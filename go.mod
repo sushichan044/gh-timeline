@@ -1,6 +1,6 @@
 module github.com/sushichan044/gh-timeline
 
-go 1.26
+go 1.26.0
 
 require (
 	github.com/Songmu/skillsmith v0.1.0
